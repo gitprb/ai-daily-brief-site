@@ -1,0 +1,32 @@
+Maya: Good morning, Theo. Welcome back to The Daily AI. Let's get straight into it.
+Theo: Morning, Maya. Headline today: AI trades rebound, open-source ambitions rise, and Huang testifies.
+Maya: And the lede is that global equities extended their best week since 2023, and the AI trade found fresh momentum while open-source ambitions and Nvidia's congressional hearing took center stage.
+Theo: That's the backdrop, but let's start with Models and Research, because the open-source story is the one I keep circling.
+Maya: Reflection AI CEO Misha Laskin argues America wins open-source AI on merit, not rent. Own, don't rent intelligence, and open-source as a strategic advantage against China.
+Theo: And it's a real shift, not just a slogan. The frontier-model race is giving way to durable, inspectable capability, which makes licensing and distribution the next battleground.
+Maya: Nvidia's edge, though, is software. The moat is not just the GPU but CUDA and the whole stack around the chips.
+Theo: Right, and that reinforces that chip advantage depends on developer and tooling lock-in. Any competitor chasing performance parity has to fight that, not just the silicon.
+Maya: And Anthropic. Valuation is on the table, but the harder question is governance. Every step up in capability should come with evidence that its use can be controlled.
+Theo: So capability gains are not a pure economic metric. Risk pricing is an open policy and market problem, not a settled valuation.
+Maya: Products next. Wearables are moving onto the eye and skin. Smart contact lenses and smart bandages, beyond wristbands and badges.
+Theo: Body-adjacent AI rather than device-adjacent. Near term is measurement and monitoring, but the ambition is a continuous biosignal layer.
+Maya: Now Rocket. The Indian Lovable and Replit rival backed by Accel and Salesforce Ventures, left with just months of runway after investors canceled a planned funding round.
+Theo: A reality check for AI app builders chasing consumer-style growth. The code-generation cohort is facing real capital and margin pressure.
+Maya: And the counterpoint in the same section: frontier-model competition is getting prohibitively expensive, so founders are moving toward manufacturing, energy, and mobility.
+Theo: AI's next durable value lies in physical systems, not pure software. A bet on long-cycle, industrial-scale returns rather than consumer AI.
+Maya: Policy and regulation next. Jensen Huang is scheduled to testify before Congress this week, before both houses, with General Counsel Tim Teter facing closed-door questioning from select House committees.
+Theo: The hearing spans intelligence and foreign affairs. AI oversight is moving from policy papers to live congressional testimony.
+Maya: And the small story with a large lesson: a hedge fund manager secretly recorded his dates, using AI tools to optimize the relationship.
+Theo: AI aimed at personal surveillance and intimacy as much as business. Consent and monitoring, a blunt reminder.
+Maya: Business and industry. Stocks build on their best week since 2023 as the AI trade rebounds, tying the tape back to the same theme driving Nvidia's spotlight.
+Theo: Emerging markets are in it too. Nifty and India's volatility index have risen together more closely than at any time since December 2023, as bulls hedge ahead of an RBI rate decision.
+Maya: And South Korea stocks climbed as authorities and financial firms agreed to double the 8 billion dollar market stabilization fund.
+Theo: Markets treating AI-linked swings as a broader volatility problem, not a blip.
+Maya: Why it matters, then. The AI trade is back in force while oversight moves into live congressional testimony. Investors are betting on durable capability, while regulators and courts are asked to define what is acceptable.
+Theo: That tension is now the defining shape of the market.
+Maya: Now my hot take, and this is opinion, not a fact. The most important AI story of the week is not a model release but the return of the AI trade and the widening gap between capability gains and governance.
+Theo: And if the market keeps rewarding raw capability while Congress and policymakers struggle to price risk, the rally will eventually meet a hard ceiling.
+Maya: What are we watching next? Huang's testimony this week, closed-door questioning Wednesday and public hearings Tuesday.
+Theo: Then the US jobs report and the RBI decision, which will test whether the AI rebound and rate-hike expectations hold. Anthropic's valuation and risk governance will keep recurring as the market prices capability gains against control.
+Maya: That's the daily. Thanks for listening, Theo.
+Theo: Good to be here, Maya. Talk soon.
