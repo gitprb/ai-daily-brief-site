@@ -1,0 +1,24 @@
+Maya: Welcome back to The Daily AI, I'm Maya, and I'm joined by Theo. Today's headline is AI trade slips as Nvidia scandal bites, while Apple eyes an agent app store.
+Theo: Good morning, Maya. And honestly, the dek says it all, vibe-coding wind-downs, music platforms policing AI content, and a Senate hearing that became a bipartisan punchline.
+Maya: And markets are still weighing whether the AI rally can hold. So let's start with models and research. Pangram CEO Max Spero concedes that AI detectors are not infallible.
+Theo: That's a small but telling signal. Detection vendors have been facing backlash for brittle classifiers, and now the market is maturing from marketing hype toward calibrated honesty.
+Maya: Right, and on the product side, Anything is recommending that its app-building customers migrate to Replit, a year after reaching a hundred million dollar valuation.
+Theo: Yeah, that's an early, hard signal. The vibe-coding app-builder model is struggling to sustain unit economics.
+Maya: And Apple, Bloomberg's Mark Gurman reports Apple may go further than a Siri third-party extensions section, bundling agent capabilities into an App Store-like layer.
+Theo: If real, that turns the App Store from an apps marketplace into an agent marketplace. A structural shift in how third-party services get surfaced inside Apple's ecosystem.
+Maya: Meanwhile Tidal is about to scrub twenty-nine million AI-generated songs and ban future uploads. The industry is moving from tolerating AI content to actively policing it.
+Theo: And Microsoft's Surface Laptop Ultra shows the flip side, a pricey laptop with on-device AI ambitions that feels painful to use. On-device AI is still a promise more than a daily driver.
+Maya: Policy next. Attorney General Todd Blanche appeared on multiple Sunday news shows defending Nvidia after a Senate hearing turned into a bipartisan grilling.
+Theo: He argues Nvidia committed no crimes, framing the episode as political theater rather than a legal inflection point. But the hearing raises the stakes for how regulators treat the most powerful AI chip maker.
+Maya: And YouTube is demonetizing AI-generated music and launching a likeness-detection tool to flag AI imitators stealing artists' voices. That follows Tidal and Deezer pulling fully AI-generated music from royalty pools.
+Theo: Now the business side. Wall Street's new overnight session kicked off Monday morning in Asia, giving the region's investors a first chance to buy and sell U.S. shares on major American exchanges during regular Asian hours.
+Maya: A structural change in where and when U.S. capital is traded. And stocks slipped as the AI trade faces scrutiny over Nvidia, Treasuries edged lower, and Bitcoin steadied after its recent plunge.
+Theo: The AI rally is now being priced against reputational and legal risk, not just growth.
+Maya: So why does it matter? The center of AI news is shifting from model releases to enforcement and economics. Vibe-coding startups are folding, music platforms are policing synthetic content, and the Nvidia hearing is turning into a political referendum on the industry's most powerful name.
+Theo: Markets are pricing those risks alongside growth. My read is that this is a healthy reckoning, but it also means sentiment can swing hard on headlines.
+Maya: Hot take from me, and this is opinion, the vibe-coding collapse is a warning, not a verdict. Tools that demo well but cannot defend unit economics will keep dying. The winners will be platforms that can keep users and revenue.
+Theo: And on Nvidia, my opinion too. The hearing will not change its dominance, but it will change how investors price it.
+Maya: What are we watching next? Whether Apple ships an agent-focused App Store layer or keeps Siri extensions incremental.
+Theo: Whether YouTube and Tidal enforcement of AI music and likeness rules draws artist pushback. Whether the Nvidia Senate episode produces formal action or fades into political theater. And whether the 23-hour trading session holds volume through the week.
+Maya: We'll be back tomorrow. I'm Maya.
+Theo: And I'm Theo. Stay sharp.
