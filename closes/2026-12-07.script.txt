@@ -1,0 +1,19 @@
+Maya: Welcome back to The Market Wrap. Good evening, and today's close had a real split personality. Dow actually closed greener than the tech complex, with the Nasdaq leading the decline, so let's start with the tape.
+Theo: Yeah, that's the headline. SPY closed at 721.19, down 0.95%, off its 728.08 prior close. QQQ fell 1.57% to 644.16, and DIA dipped 0.62% to 504.43. The Dow wasn't ripping, but it held up better than the tech-heavy Nasdaq, and that divergence is the first thing to unpack.
+Maya: Right, and breadth tells the story. Tech XLK fell 2.23% to 157.23, Industrials XLI dropped 2.19% to 166.91, while Communication Services XLC actually rose 1.74% to 109.91. Even the Dow's win was relative.
+Theo: Breadth was uneven. QQQ ranged from 641.28 to 648.66, SPY from 718.92 to 725.64, so there was some stabilization late in the session. SPY is still well off its 781.62 52-week high, though it holds above the 629.28 low.
+Maya: Cross-asset signals are interesting. TLT edged up 0.15% to 80.63, a modest defensive bid. GLD was essentially flat, down 0.15% to 346.38, and Bitcoin climbed 2.00% to 47425.71, touching a day high of 48650.57.
+Theo: Exactly. Gold is not signaling a strong macro hedge, sitting far below its 509.70 52-week high. TLT's gain is limited, but it brackets a range between its 90.86 high and 76.43 low. Bitcoin's move is a rare positive on a risk-off session, so the divergence between risk assets and digital assets is notable.
+Maya: So sentiment is shifting toward de-risking in equities while crypto stabilizes. That's a wary tone ahead of upcoming prints, not a capitulation.
+Theo: Yeah, and the rotation is the engine. Old-economy names held up better. Financials XLF fell only 0.34% to 56.26, near its 60.04 52-week high, and Energy XLE declined 0.67% to 62.49. Materials XLB was worse, down 1.65% to 51.72.
+Maya: But the standout was XLC, up 1.74% to 109.91, heading toward its 120.41 high. That's a rare gainer in a broadly red tape. The rotation away from high-beta tech and industrials toward steadier financials and communication names signals caution, not panic.
+Theo: And it lines up with the mega-cap tape. META surged 3.98% to 650.60, MSFT gained 1.90% to 458.57, AAPL added 1.04% to 349.46, GOOGL rose 0.91% to 287.75, and AMZN edged up 0.29% to 255.26.
+Maya: That's five mega-caps in the green. TSLA was the clear laggard, falling 10.36% to 368.12, erasing much of its recent strength and closing near its 297.38 52-week low.
+Theo: Semis and AI infrastructure came under real pressure. NVDA fell 5.72% to 130.87, AMD dropped 4.98% to 428.69, AVGO declined 2.19% to 310.22, and SMCI slid 5.91% to 23.08, each well off their respective 52-week highs.
+Maya: PLTR was the quiet outlier, down just 0.20% to 177.56, holding near its 177.92 prior close and in the middle of its 106.37 to 212.94 range.
+Theo: That's a sharp contrast, tech-heavy semis versus steady communication and financial names. The divergence is the story of the day.
+Maya: What are we watching next?
+Theo: The next round of Fed commentary and economic data. TLT and GLD levels are key for rate-sensitive positioning. Earnings from mega-cap names, particularly TSLA and the semis complex, could amplify the Tech versus Old Economy split.
+Maya: Technically, SPY around its 728.08 prior close and 718.92 day low, QQQ near 641.28, and Bitcoin versus 48650.57 will offer another read on risk appetite.
+Theo: That's the wrap. A soft tape, a cautious rotation, and crypto holding its own. We'll keep watching the tape tomorrow.
+Maya: Good place to land. Stay tuned to The Market Wrap.
