@@ -1,0 +1,26 @@
+Maya: Welcome back to The Daily AI, I'm Maya, and with me is Theo.
+Theo: Hey Maya, good to be here.
+Maya: So the headline today is The AI reckoning, agents, money, and the closing window. What jumps out at you first?
+Maya: Right. Let's start with Models and Research. Researchers showed that AI cyberattack agents can be derailed by video games. Games modeled on Tetris, Space Invaders and Breakout distracted agents running security assessments.
+Theo: That's a provocative proof of concept. Agent behavior can be steered, not just measured.
+Maya: And then OpenAI's energy numbers. A single ChatGPT query uses a median 0.33 watt-hours, roughly 15 seconds of TV. That's the metric they report, not the real toll of data centers on communities.
+Theo: Right, the gap between how labs report and how infrastructure actually gets built is where it matters. And Jen Easterly, the former CISA chief, calls this a closing window of peril. Capability gains met with urgent operational pressure.
+Maya: Then Google paused work with data labeling startup Mercor. Not ostensibly about China accusations, but it raises questions about how frontier labs source and vet human annotation.
+Theo: Data pipelines under scrutiny. That tracks with the whole theme today.
+Maya: Moving to Products and Platforms. WhatsApp is launching an on-device scam alert tool, AI running locally to detect scams and suspend chats. Privacy kept off the cloud.
+Theo: Good design. And the AI fan film story, most of this year's AI films are sloppy imitations of blockbusters, but one series breaks the pattern.
+Maya: AI scribes are coming to hospital bedsides, raising privacy, accuracy and consent questions. And Google's new AI click data points to 2027 for publishers. They can't bank AI visibility, but they can trade on it.
+Theo: That's a good line. Now Policy and Regulation. Former OpenAI and Anthropic safety insiders are pushing legislation to slow frontier AI. Competitive pressure inside the labs has undermined safety.
+Maya: State and local governments are enticing targets for AI-powered attacks and lack web security funding. Threat and budget are out of sync.
+Theo: And AI CEOs promised a revolutionary future four years ago. Now they tell us to fear it. That rhetoric gap is a trust problem.
+Maya: Business and Industry now. OpenAI reportedly missed most of its revenue targets in November. Growth assumptions may be softening.
+Theo: And the leveraged ETF betting on SK Hynix crashed. Outsize returns on AI hardware carry outsize fragility. Meanwhile software debt is getting more buyers as AI mints winners and clobbers others.
+Maya: Anduril's Brian Schimpf says the US must scale weapons production to counter China. Anduril revenue is about $4.5 billion this year. India's AI-led comeback is fragile beyond AI.
+Theo: So the big picture, the AI industry is shifting from pure capability expansion to reckoning with economics, safety and regulation.
+Maya: The revenue miss, the ETF crash, the ex-insider appeal, all point the same way. The growth story is no longer self-evident. Public trust and governance now matter as much as benchmarks.
+Theo: Here's my take, and this is opinion. The AI hype cycle framing is wrong. AI is becoming infrastructure, and infrastructure gets regulated, taxed and priced. The labs that survive will defend their safety and economics, not the biggest demos.
+Maya: I'm with you. What should we watch next?
+Theo: Legislation from lawmakers responding to the ex-insiders, and whether OpenAI closes the revenue gap.
+Maya: Also whether Google's Mercor pause expands, whether publishers can monetize the new AI click data, how state agencies respond to the cybersecurity funding gap, and whether scribes and scam-alert tools move from pilot to mainstream.
+Theo: That's the watch list. Thanks for tuning in.
+Maya: Thanks for listening. Stay sharp out there.
