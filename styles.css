@@ -708,7 +708,7 @@ html[data-theme="dark"] .market-table .down { color: #f87171; }
   transform: translateY(-50%);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
   z-index: 1000;
   background: color-mix(in srgb, var(--surface) 86%, transparent);
   backdrop-filter: blur(12px);
@@ -732,9 +732,9 @@ html[data-theme="dark"] .market-table .down { color: #f87171; }
   justify-content: flex-end;
 }
 .section-rail-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
+  width: 10px;
+  height: 2px;
+  border-radius: 1px;
   background: var(--hairline);
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   flex-shrink: 0;
@@ -756,7 +756,7 @@ html[data-theme="dark"] .market-table .down { color: #f87171; }
 .section-rail-item.active { color: var(--accent); font-weight: 700; }
 .section-rail-item.active .section-rail-dot {
   background: var(--accent);
-  transform: scale(1.5);
+  width: 22px;
 }
 .section-rail-item:hover { color: var(--ink); }
 .section-rail-item:hover .section-rail-dot { background: var(--accent); }
