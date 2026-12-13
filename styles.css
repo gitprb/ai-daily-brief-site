@@ -779,3 +779,9 @@ html[data-theme="dark"] .stale-banner {
   border-color: #5c4a1e;
   color: #f5d78e;
 }
+
+.feed-health {
+  font-size: 0.72rem;
+  color: var(--muted);
+  letter-spacing: 0.03em;
+}
