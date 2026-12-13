@@ -785,3 +785,31 @@ html[data-theme="dark"] .stale-banner {
   color: var(--muted);
   letter-spacing: 0.03em;
 }
+
+.top-stories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+  max-width: 860px;
+  margin: 0 auto 18px;
+  padding: 0 20px;
+}
+.top-stories .ts-label {
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--orange);
+  flex-shrink: 0;
+}
+.top-stories a {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.top-stories a:hover { color: var(--ink); border-bottom-color: var(--accent); }
