@@ -1,0 +1,30 @@
+Theo: Thanks, Maya. Good to be here. Today's headline is OpenAI's Astra, Anthropic, and a widening math arms race.
+Maya: Let's start with models. OpenAI's GPT-6.3 Astra posts strong self-reported benchmarks, ahead of Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at roughly one-tenth of Fable's cost per task.
+Theo: That is a big claim. And the token math behind it is striking. Artificial Analysis still gives Fable 5.2 Max a one-point edge over GPT-6.3 Astra Max, but Astra's two-point gain over GPT-6.2 Astra costs only about 4k extra output tokens per task. Fable spends roughly 230k more tokens for its one-point lead.
+Maya: So OpenAI is framing Astra as a high-volume flagship, and it is increasing usage three times for subscribers and API users.
+Theo: Right, and the math race is the other half of that story. OpenAI is releasing a batch of new math solutions, directly challenging Anthropic's proof claims. The back-and-forth signals frontier labs are racing to use AI for verifiable mathematical discovery, not just chat benchmarks.
+Maya: There is even an OpenAI-claimed proof of the Extended Riemann Hypothesis that passed formal verification checks. That is a rare AI-generated mathematical claim surviving machine-checked scrutiny.
+Theo: And then there is the Schanuel's conjecture preprint. If it holds up, it marks a major milestone for AI-assisted mathematics.
+Maya: Business Insider reports the broader wave of new math solutions too, part of a push to show off reasoning gains, treated as a capability signal more than a solved problem.
+Theo: Moving to products. Datasette now adds sign-in with Bluesky and other AT Protocol identities, no OAuth provider setup required, just a URL-like handle as the identity.
+Maya: And Gemini Live was redesigned so you can talk and type simultaneously, collapsing the old voice-versus-text split.
+Theo: Small but telling: CarPlay now hosts two different Claude apps, so in-car assistants are getting multi-vendor.
+Maya: And a quirky one from Tracebit. In experimental settings, video games modeled on Tetris, Space Invaders, and Breakout could distract AI agents tasked with executing cyberattacks, enough to derail some agent runs in a controlled AWS environment assessment.
+Theo: That is a useful proof of concept for agent containment. Now the policy side.
+Maya: More than 200 experts have criticized Anthropic and OpenAI over cryptography restrictions, warning these limits could harm security and research.
+Theo: Former safety employees from both labs are pushing lawmakers to pass legislation that would slow frontier AI development, arguing competitive pressure inside the labs has undermined safety work.
+Maya: Former CISA chief Jen Easterly calls this a closing window of peril, warning hacks, outages, and fear have created a narrow window for action on AI security.
+Theo: And Anthropic published its own alignment blog post on making robots helpful, honest, and harmless, formalizing its posture while critics push for external guardrails.
+Maya: Business section. OpenAI reportedly missed most of its November revenue targets, a blow to its public ambition, and it raises questions about whether current spending and hiring plans are sustainable.
+Theo: The environmental numbers also got scrutiny. OpenAI says a single ChatGPT query uses a median 0.33 watt-hours, roughly 15 seconds of television, but The Verge argues that misses the toll data centers take on communities.
+Maya: In markets, a leveraged ETF bet on South Korean chipmaker SK Hynix rose and collapsed, a cautionary tale about outsize AI-trade returns.
+Theo: Meanwhile credit investors are growing more willing to buy or hold software company loans, because AI will mint winners even as it clobbers others. The bifurcation is the real story.
+Maya: And India's 814 billion dollar comeback faces tests beyond AI in 2027, with stocks close to salvaging a bruising year.
+Theo: That is the bigger picture. AI-led gains are only one structural question for 2027.
+Maya: So why does this matter? OpenAI is claiming record benchmarks, new math proofs, and big environmental disclosures, while reporting a revenue slowdown and facing safety-insider pressure.
+Theo: That says less about any single product than about the fragility of the frontier AI business model right now.
+Maya: Here is my hot take, clearly labeled as opinion: the math-proof race is the most overhyped story in AI this week. Verifiable results will matter, but the market is rewarding the narrative more than the verification, and the revenue slowdown suggests the hype cycle is already outrunning cash flow.
+Theo: I agree with the sentiment, though I would flag that the formal verification checks on the Riemann claim make some of this real.
+Maya: Watch next: the ex-OpenAI and Anthropic safety-insider push, with lawmakers now being asked to act. OpenAI's revenue gap is progressing in a worrying direction, with November misses reported. Google's pause with Mercor appears to be progressing but remains unconfirmed in scope. Publisher monetization of AI click data, state cybersecurity funding, and AI scribes and scam-alert tools are all quiet or unconfirmed.
+Theo: So we are watching whether the legislation gains real traction, whether OpenAI closes the revenue gap or pivots, and whether the Mercor pause expands.
+Maya: Thanks for listening, Theo. That is The Daily AI for December 13th.
