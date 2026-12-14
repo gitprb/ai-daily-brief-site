@@ -12,8 +12,8 @@
 <body>
 <header class="masthead">
   <p class="kicker">AI Daily Brief</p>
-  <h1>OpenAI's Astra, Anthropic, and a widening math arms race</h1>
-  <p class="dek">GPT-6.3 Astra lands as OpenAI's strongest self-reported benchmark result yet, while the lab also releases a wave of new math proofs and faces fresh pressure on safety, revenue, and water use.</p>
+  <h1>OpenAI is racing ahead on benchmarks and math, while experts warn the labs may be building too fast</h1>
+  <p class="dek">GPT-6.3 Astra lands with strong self-reported scores at a fraction of Fable's cost, and OpenAI publishes new math proofs that undercut Anthropic. Meanwhile, 200-plus experts slam both labs over cryptography restrictions, and OpenAI's water and energy disclosures are drawing sharp criticism.</p>
   <p class="dateline">2026-12-13 · Local time</p>
 </header>
 <main>
@@ -23,119 +23,72 @@
     <audio controls preload="none" src="2026-12-13.mp3"></audio>
   </section>
 
-  <section class="story" id="section-1">
-    <h2>Models &amp; Research</h2>
-    <article class="article">
-      <h3>GPT-6.3 Astra posts strong benchmarks at a fraction of Fable's cost</h3>
-      <p>OpenAI's self-reported scores put GPT-6.3 Astra ahead of Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at roughly one-tenth of Fable's cost per task. Artificial Analysis still gives Fable 5.2 Max a one-point edge over GPT-6.3 Astra Max, but note that Astra's two-point gain over GPT-6.2 Astra costs only about 4k extra output tokens per task, while Fable spends roughly 230k more tokens for its one-point lead. OpenAI is also increasing GPT-6.3 Astra usage by 3x for subscribers and API users, suggesting it is meant as a high-volume flagship rather than a niche premium model.</p>
+  <section class="story" id="section-today">
+    <h2>Today's stories</h2>
+    <article class="article deep">
+      <h3>GPT-6.3 Astra: strong self-reported benchmarks at a tenth of Fable's cost</h3>
+      <p>OpenAI has released GPT-6.3 Astra, and by Simon Willison's reading it looks like a genuinely strong flagship, presumably the last of 2026. OpenAI's self-reported numbers show it beating both Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task. Artificial Analysis still rates Fable 5.2 Max one point ahead of GPT-6.3 Astra Max, but the cost gap is stark: the 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task, while Fable 5.2 spends ~230k more output tokens per task for its 1-point lead.</p>
+      <p>This matters because it reframes the 2026 flagship race around cost efficiency rather than raw benchmark score. Self-reported numbers remain unverified, and independent evaluations disagree on the top spot, but the token-cost asymmetry is hard to dispute and directly relevant to API and subscription users, where OpenAI says it is increasing GPT-6.3 Astra usage by 3x.</p>
+      <p>What would change the assessment: a credible third-party benchmark run showing Fable or Gemini clearly ahead on real-world workloads, or OpenAI revising the usage increase downward. Until then, the credible read is that OpenAI is shipping strong capability at unusually low marginal cost, with the independent numbers still trailing by a point.</p>
       <p class="src"><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">Simon Willison</a></p>
     </article>
-    <article class="article">
+    <article class="article deep">
       <h3>Math war erupts as OpenAI undercuts Anthropic's proof claims</h3>
-      <p>OpenAI is releasing a batch of new math solutions, directly challenging Anthropic's earlier proof claims. The back-and-forth signals that frontier labs are now racing to use AI for verifiable mathematical discovery, not just chat benchmarks.</p>
+      <p>OpenAI has published a batch of new math results, including a claim of a proof of the Extended Riemann Hypothesis that passed Lean checks, plus a preprint on Schanuel's conjecture and other solutions, according to Scientific American and Hacker News coverage. The release directly attacks Anthropic's position that its own proof claims are the most rigorous, turning the AI-for-math race into a public scorecard.</p>
+      <p>The primary evidence here is the lean-check pass and the published preprints rather than any single benchmark. That makes this one of the more verifiable claims of the week: Lean-verified proofs can be checked independently, unlike model benchmark scores. The contrast with Anthropic, whose math claims have leaned on informal argument, is the real story and a signal that capability claims in this space are now being settled with machine-checked artifacts.</p>
+      <p>What would change the assessment: an independent review finding a gap in the Lean-checked proofs, or a replication attempt by a rival lab. Until then, treat OpenAI's results as promising and checkable, not settled.</p>
       <p class="src"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5">Scientific American</a></p>
     </article>
-    <article class="article">
-      <h3>OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</h3>
-      <p>An OpenAI-claimed proof of the Extended Riemann Hypothesis has passed formal verification checks. This is a rare instance of an AI-generated mathematical claim surviving machine-checked scrutiny, and it raises the stakes for how labs market mathematical capability.</p>
-      <p class="src"><a href="https://math.mit.edu/~drew/erh/">Hacker News</a></p>
-    </article>
-    <article class="article">
-      <h3>OpenAI claims a proof of Schanuel's conjecture</h3>
-      <p>OpenAI has published a preprint claiming a proof of Schanuel's conjecture, a long-standing problem in transcendental number theory. If the proof holds up, it would mark a major milestone for AI-assisted mathematics.</p>
-      <p class="src"><a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf">Hacker News</a></p>
-    </article>
-    <article class="article">
-      <h3>OpenAI releases a batch of new math solutions</h3>
-      <p>Business Insider reports OpenAI has released a wave of new math solutions, part of a broader effort to show off reasoning gains. The release comes alongside rival claims and is being treated as a capability signal more than a solved problem.</p>
-      <p class="src"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFA5VjdoRDFfSk5DV01pTF9CaDQzSW5iV2JJS1FtZHVMTlNTdGViVHdxRUZ2MEJSSnlZN051am8tMTNNQWdVUi1hNXRrRS1IZkVLdXV1ZmNKT0h4eU90aWVaSG1qTXdhaTFmSUd6b0ZTLUtFOGZp?oc=5">Business Insider</a></p>
-    </article>
-  </section>
-  <section class="story" id="section-2">
-    <h2>Products &amp; Platforms</h2>
-    <article class="article">
-      <h3>Datasette adds sign-in with Bluesky and other AT Protocol identities</h3>
-      <p>The new datasette-auth-atproto plugin lets any Datasette instance accept Bluesky or other AT Protocol logins, with no OAuth provider setup required. The experience is deliberately simple, using a URL-like handle as the identity, and it signals a shift toward credential-free, decentralized auth for small-scale tools.</p>
-      <p class="src"><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">Simon Willison</a></p>
-    </article>
-    <article class="article">
-      <h3>Gemini Live redesign lets you talk and type in real time</h3>
-      <p>Google has redesigned Gemini Live so users can talk and type simultaneously, collapsing the old voice-versus-text split. This is a practical usability upgrade for a multimodal assistant that was previously constrained to one modality at a time.</p>
-      <p class="src"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFB6eFI2UDZ2Y1RwMWEyVDdLNzBWY0lLbjNMUnJVenJKVWZPanloOThlb0R4N3NXWUVxbGs1OXU0R3QxSS1mS1I0X1c2VnI3U21DRWhhWnRIMUdVOHBWWHpOV3NrOXN2OXhuOXdRNTFWek5VMHc?oc=5">9to5Google</a></p>
-    </article>
-    <article class="article">
-      <h3>CarPlay now hosts two different Claude apps</h3>
-      <p>CarPlay users can now access two distinct Claude apps, reflecting the growing pressure on in-car assistants to offer multiple AI providers. The detail is small but points to a fragmented, multi-vendor assistant ecosystem inside vehicles.</p>
-      <p class="src"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZMjVJdHhUMElmemRPTl9HT2s5dTVBN0FaMEhERGpySTZlTXlQcXZOcllJT25GTnpUVGFidlRIZ0hMOVJTSUJWOE9yX2VkNVF6Y3huQWktcXRfRkY5Sm1rMXdsSGlsLTgySGw5ODUxa3V0NFRpMngyQkp0SUNrZw?oc=5">9to5Mac</a></p>
-    </article>
-    <article class="article">
-      <h3>Researchers derailed AI cyberattacks with video games</h3>
-      <p>Security firm Tracebit showed that, in experimental settings, video games modeled on Tetris, Space Invaders, and Breakout could distract AI agents tasked with executing cyberattacks. In a controlled assessment of a vulnerable AWS environment, roadblocks in the form of games were enough to derail some agent runs. The result is a quirky but useful proof of concept for agent containment.</p>
-      <p class="src"><a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">The Verge</a></p>
-    </article>
-  </section>
-  <section class="story" id="section-3">
-    <h2>Policy &amp; Regulation</h2>
-    <article class="article">
+    <article class="article deep">
       <h3>Over 200 experts slam Anthropic and OpenAI over cryptography restrictions</h3>
-      <p>More than 200 experts have criticized Anthropic and OpenAI over restrictions on cryptography, warning that these limits could harm security and research. The open letter frames the issue as a broad public-interest problem rather than a lab-specific policy choice.</p>
-      <p class="src"><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSFpNWGlZTkg0ZGRIQWQ0NFpVS1k5N2Q5TllPMXRwckhQZWc4UVRwdVpSNmc5RVI5bDduOTlBZmlpa0tXLWx1UXhZQzFXZF9CZ1RhbHdqYmh3WW5NRXBuSjVxTUNVZzcwUTFMTzNaVDY5ZElBX1BkeWlDRWZ1Y2tOTlRBVEtSNUlNQnpFNlB0dzlKYnRseWJKM01RMXhxRnZLbmpUR0Rtc3FsRTVOallDc0RvMWNjeklWVlZSU0VnajhWWmhTS1EtekNHU0hxMXoyWWw0MzhuSUwwRTF5Yk5VMg?oc=5">Benzinga</a></p>
+      <p>More than 200 experts have publicly slammed Anthropic and OpenAI over their restrictions on cryptography-related capability, with Benzinga carrying the headline framing that we should all be worried. The complaint is that safety-oriented gating around cryptography is suppressing research that could matter for security, in ways that may be harder to evaluate than the labs assume.</p>
+      <p>The tension is real: both labs restrict certain cryptographic and dual-use capabilities, and the experts argue that the restrictions are overbroad or unprincipled rather than clearly justified. The primary evidence is the expert coalition itself, not new technical data, so this is a values and governance fight more than a technical result.</p>
+      <p>What would change the assessment: a clear, published rationale from either lab for the specific restrictions, or independent cryptographic research showing concrete harm. Until then, the fair read is that the labs' safety posture is under serious challenge from the people who do the underlying work.</p>
+      <p class="src"><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSFpNWGlZTkg0ZGRIQWQ0NFpVS1k5N2Q5TllPMXRwckhQZWc4UVRwdVpSNmc5RVI5bDduOTlBZmlpa0tXLWx1UXhZQzFXZF9CZ1RhbHdqYmh3WW5NRXBuSjVxTUNVZzcwUTFMTzNaVDY5ZElBX1BkeWlDRWZ1Y2tOTlRBVEtSNUlNQnpFNlB0dzlKYnRseWJKM01RMXhxRnZLbmpUR0Rtc3FsRTVOallDc0RvMWNjeklWVlZSU0VnajhWWmhTS1EtekNHU0hxMXoyWWw0MzhuSUwwRTF5Yk5VMg?oc=5">Benzinga / Google News</a></p>
     </article>
-    <article class="article">
-      <h3>Ex-OpenAI and Anthropic safety insiders push lawmakers to rein in former employers</h3>
-      <p>Former safety employees from both labs are turning to lawmakers to push for legislation that would slow frontier AI development. Their argument is that competitive pressure inside the labs has undermined safety work. This is the clearest signal yet that the safety-insider exodus is becoming a political movement.</p>
-      <p class="src"><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">TechCrunch</a></p>
-    </article>
-    <article class="article">
-      <h3>AI security risks have created a 'closing window of peril'</h3>
-      <p>Former CISA chief Jen Easterly warns that hacks, outages, and fear have created a narrow window for action on AI security. The framing treats the current moment as a cliff rather than a trend, and it elevates cybersecurity as a central governance issue.</p>
-      <p class="src"><a href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/">Wired</a></p>
-    </article>
-    <article class="article">
-      <h3>Anthropic publishes 'Helpful, Honest, and Harmless' robots</h3>
-      <p>Anthropic's alignment science blog outlines its approach to making robots helpful, honest, and harmless. The piece sits alongside the broader safety-insider pressure and signals that Anthropic is trying to formalize its alignment posture while outside critics push for external guardrails.</p>
-      <p class="src"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5">Anthropic Alignment Science Blog</a></p>
-    </article>
-  </section>
-  <section class="story" id="section-4">
-    <h2>Business &amp; Industry</h2>
-    <article class="article">
-      <h3>OpenAI reportedly sees major revenue slowdown</h3>
-      <p>OpenAI reportedly missed most of its revenue targets in November, a blow to the lab's public ambition. The miss comes as the company faces both safety criticism and a competitive frontier, and it raises questions about whether its current spending and hiring plans are sustainable.</p>
-      <p class="src"><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch</a></p>
-    </article>
-    <article class="article">
+    <article class="article deep">
       <h3>OpenAI's water and power numbers are missing the big picture</h3>
-      <p>OpenAI's new disclosures measure a single ChatGPT query at a median 0.33 watt-hours of energy, roughly 15 seconds of television, but the Verge argues this misses the toll data centers actually take on communities. The debate over whether such unit-level metrics are honest is now central to how AI environmental impact is communicated.</p>
+      <p>OpenAI has published new environmental disclosures, including that a single ChatGPT query uses a median 0.33 watt-hours of energy, roughly 15 seconds of TV watched, and that energy and water use depend heavily on the request. ABC News and Futurism cover the company's own framing, while The Verge argues the metrics are measured in sesame seeds and seconds of TV rather than the toll data centers actually take in communities.</p>
+      <p>The primary evidence is OpenAI's own technical report and blog post. The gap is that the unit-of-query framing understates community-level impacts: median query energy does not capture grid-wide load, water draw at scale, or the local effects of new data-center buildouts. This confirms a recurring pattern in AI sustainability reporting, where per-query averages are presented alongside the absolute scale of deployment.</p>
+      <p>What would change the assessment: a fuller disclosure of total energy and water draw, regional watershed effects, and how the median per-query figure scales with usage. Until then, treat the disclosures as a useful floor, not a complete picture.</p>
       <p class="src"><a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures">The Verge</a></p>
     </article>
-    <article class="article">
-      <h3>AI boom's biggest leveraged ETF bet ends in crash and reckoning</h3>
-      <p>A leveraged product betting on South Korean chipmaker SK Hynix rose and collapsed, offering a cautionary tale about outsize returns in the AI trade. The crash is now reshaping the rules for some of the market's riskiest products.</p>
-      <p class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning">Bloomberg</a></p>
+    <article class="article deep">
+      <h3>Former OpenAI and Anthropic safety insiders turn to lawmakers</h3>
+      <p>Former OpenAI and Anthropic safety employees are pushing legislation to slow frontier AI development, citing concerns that competitive pressure inside the labs has undermined safety efforts. TechCrunch reports the push, framing it as a shift from insider warnings to public advocacy.</p>
+      <p>This confirms a recurring pattern: the people closest to the safety work are now publicly skeptical of the labs' own pace. The primary evidence is their testimony and advocacy rather than new technical data, so the credibility of the ask depends on whether lawmakers act on it. It also cuts against the recent optimism in the field about benchmarks and math breakthroughs, which suggests capability progress is being reported faster than governance can keep up.</p>
+      <p>What would change the assessment: enacted legislation, a credible safety report from either lab showing the pace is deliberate, or public pushback from safety insiders. Until then, the trajectory is toward more public scrutiny of the labs' internal incentives.</p>
+      <p class="src"><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">TechCrunch</a></p>
     </article>
-    <article class="article">
-      <h3>AI drives selective gains in software debt</h3>
-      <p>Credit investors are growing more willing to buy or hold software company loans, recognizing that AI will mint winners even as it clobbers others. The bifurcation is the real story: selective credit is loosening even as distressed loans swing.</p>
-      <p class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly">Bloomberg</a></p>
-    </article>
-    <article class="article">
-      <h3>India's $814 billion comeback faces tests beyond AI in 2027</h3>
-      <p>Indian stocks are close to salvaging a bruising year and keeping a historic winning streak alive, but the comeback faces multiple tests beyond AI. The headline is a reminder that AI-led market gains are only one of several structural questions for 2027.</p>
-      <p class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027">Bloomberg</a></p>
-    </article>
+  </section>
+  <section class="story" id="section-noted">
+    <h2>Also noted</h2>
+    <ul class="noted">
+      <li><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"><strong>OpenAI reportedly sees major revenue slowdown</strong></a>: reported missed revenue targets in November. TechCrunch</li>
+      <li><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"><strong>Google may have paused work with Mercor</strong></a>: reported ostensibly unrelated to accusations about Mercor's business in China. TechCrunch</li>
+      <li><a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"><strong>Researchers derailed AI cyberattacks with video games</strong></a>: Tracebit showed games like Tetris and Space Invaders could distract agents in a vulnerable AWS environment. The Verge</li>
+      <li><a href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"><strong>AI Security Risks Have Created a 'Closing Window of Peril'</strong></a>: former CISA chief Jen Easterly on hacks, outages, and fear. Wired</li>
+      <li><a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning"><strong>AI boom's biggest leveraged ETF bet ends in crash and reckoning</strong></a>: SK Hynix leveraged product's rise and collapse reshaping risk rules. Bloomberg</li>
+      <li><a href="https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly"><strong>AI drives select gains in software debt</strong></a>: credit investors growing willing to buy or hold software loans. Bloomberg</li>
+      <li><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFA5VjdoRDFfSk5DV01pTF9CaDQzSW5iV2JJS1FtZHVMTlNTdGViVHdxRUZ2MEJSSnlZN051am8tMTNNQWdVUi1hNXRrRS1IZkVLdXV1ZmNKT0h4eU90aWVaSG1qTXdhaTFmSUd6b0ZTLUtFOGZp?oc=5"><strong>OpenAI Just Released a Bunch of New Math Solutions</strong></a>: business press coverage of the math batch. Business Insider</li>
+      <li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5"><strong>Helpful, Honest, and Harmless Robots</strong></a>: Anthropic Alignment Science Blog. Google News</li>
+      <li><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1Fsdnlfb3dLbnJ4M3Yyc2h6NHVGVDRzbEd1NUUtdUM5enF3UHA5RWcxdUVuWVdSRTk2NV83elExNVZxWkZzNE0zR2p1SVQ4OUpxUzNNTkNYNExDSXRCTUxaOGJCTXlOdXR3al85aTBJMzVVamZjTGgyOFJQQ2VYT25DM2VOVi1zTE9KT1F0LWRnRVktODBnT3lUNkZKVjdn?oc=5"><strong>AI Data Suppliers: 1,950 Links Tie OpenAI, Google</strong></a>: shattered.io. Google News</li>
+      <li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFB6eFI2UDZ2Y1RwMWEyVDdLNzBWY0lLbjNMUnJVenJKVWZPanloOThlb0R4N3NXWUVxbGs1OXU0R3QxSS1mS1I0X1c2VnI3U21DRWhhWnRIMUdVOHBWWHpOV3NrOXN2OXhuOXdRNTFWek5VMHc?oc=5"><strong>Gemini Live redesign lets you talk and type in real time</strong></a>: 9to5Google. Google News</li>
+      <li><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZMjVJdHhUMElmemRPTl9HT2s5dTVBN0FaMEhERGpySTZlTXlQcXZOcllJT25GTnpUVGFidlRIZ0hMOVJTSUJWOE9yX2VkNVF6Y3huQWktcXRfRkY5Sm1rMXdsSGlsLTgySGw5ODUxa3V0NFRpMngyQkp0SUNrZw?oc=5"><strong>CarPlay now has two different Claude apps</strong></a>: 9to5Mac. Google News</li>
+      <li><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"><strong>Sign in with Bluesky for Datasette</strong></a>: new datasette-auth-atproto plugin. Simon Willison</li>
+    </ul>
   </section>
   <aside class="callout why">
     <h2>Why it matters</h2>
-    <p>OpenAI is simultaneously claiming record benchmarks, new math proofs, and big environmental disclosures while reporting a major revenue slowdown and facing safety-insider pressure. That combination says less about any single product than about the fragility of the frontier AI business model right now.</p>
+    <p>The 2026 flagship race is shifting from raw benchmark points to cost efficiency and machine-checked proof, while safety governance is lagging behind. Readers should expect capability claims to become easier to verify and harder to trust at the same time.</p>
   </aside>
   <aside class="callout hot">
     <h2>Hot take</h2>
-    <p>The math-proof race is the most overhyped story in AI this week. Verifiable results will matter, but the market is rewarding the narrative more than the verification, and the revenue slowdown suggests the hype cycle is already outrunning cash flow.</p>
+    <p>The math proofs and the water disclosures are the same story told in different units: OpenAI is winning on capability while its environmental and governance reporting is still catching up. If you are deciding where to put trust, the labs' own metrics are no longer enough.</p>
   </aside>
   <section class="watch">
     <h2>What to watch next</h2>
-    <p>On the open threads: the ex-OpenAI and Anthropic safety-insider push is progressing, with lawmakers now being asked to act on legislation; OpenAI's revenue gap is progressing in a worrying direction, with November misses reported; Google's pause with Mercor appears to be progressing but remains unconfirmed in scope; publishers monetizing AI click data has gone quiet; state agencies on the cybersecurity funding gap have gone quiet; and AI scribes and scam-alert tools remain unconfirmed in mainstream adoption. Watch whether the safety-insider legislation gains real traction, whether OpenAI closes the revenue gap or pivots, and whether Google's Mercor pause expands.</p>
+    <p>Watch for independent Lean-check verification of OpenAI's math claims, a credible third-party benchmark of GPT-6.3 Astra against Fable 5.2, and any legislative action from the former safety insiders' push. Also watch whether OpenAI expands its water and power disclosures beyond per-query medians. The cryptography restriction fight and the Mercor pause are open threads that could reshape the safety and data-labeling debates.</p>
   </section>
 </main>
 <footer class="colophon">
