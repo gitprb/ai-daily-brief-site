@@ -6,7 +6,9 @@
   var root = document.documentElement;
   var stored = null;
   try { stored = localStorage.getItem('adb-theme'); } catch (e) {}
-  root.setAttribute('data-theme', stored === 'light' ? 'light' : 'dark');
+  var theme = (stored === 'light' || stored === 'dark') ? stored
+    : (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  root.setAttribute('data-theme', theme);
 
   if (document.querySelector('.theme-toggle')) return;
 

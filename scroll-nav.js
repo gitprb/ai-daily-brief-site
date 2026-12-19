@@ -67,7 +67,9 @@ function initScrollRail() {
 
     item.addEventListener("click", (e) => {
       e.preventDefault();
-      target.el.scrollIntoView({ behavior: "smooth", block: "start" });
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)").matches;
+      target.el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
     });
 
     rail.appendChild(item);

@@ -4,75 +4,114 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Daily Brief: Archive</title>
-<link rel="stylesheet" href="styles.css?v=4">
-<script>document.documentElement.setAttribute("data-theme",(function(){try{return localStorage.getItem("adb-theme")==="light"?"light":"dark"}catch(e){return "dark"}})());</script>
-<script defer src="theme.js?v=4"></script>
+<meta name="description" content="Archive of 28 AI daily briefs and 21 market closes, newest first.">
+<link rel="canonical" href="https://gitprb.github.io/ai-daily-brief-site/archive.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Daily Brief">
+<meta property="og:title" content="AI Daily Brief: Archive">
+<meta property="og:description" content="Archive of 28 AI daily briefs and 21 market closes, newest first.">
+<meta property="og:url" content="https://gitprb.github.io/ai-daily-brief-site/archive.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Daily Brief: Archive">
+<meta name="twitter:description" content="Archive of 28 AI daily briefs and 21 market closes, newest first.">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily Brief" href="https://gitprb.github.io/ai-daily-brief-site/feed.xml">
+<link rel="stylesheet" href="styles.css?v=5">
+<script>document.documentElement.setAttribute("data-theme",(function(){try{var s=localStorage.getItem("adb-theme");if(s==="light"||s==="dark")return s;}catch(e){}return (window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches)?"light":"dark";})());</script>
+<script defer src="theme.js?v=5"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="masthead">
   <p class="kicker">AI Daily Brief</p>
   <h1>Archive</h1>
   <p class="dek">28 briefs, 21 market closes, newest first</p>
 </header>
-<main>
+<main id="main">
+  <label class="archive-search" for="archive-q">Search editions
+    <input id="archive-q" type="search" placeholder="e.g. Anthropic, markets, GPT" autocomplete="off">
+  </label>
   <h2>Daily briefs</h2>
-  <ul class="archive-list">
-<li><a href="briefs/2026-12-18.html">2026-12-18</a></li>
-<li><a href="briefs/2026-12-17.html">2026-12-17</a></li>
-<li><a href="briefs/2026-12-16.html">2026-12-16</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-15.html">2026-12-15</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-14.html">2026-12-14</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-13.html">2026-12-13</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-12.html">2026-12-12</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-11.html">2026-12-11</a></li>
-<li><a href="briefs/2026-12-10.html">2026-12-10</a></li>
-<li><a href="briefs/2026-12-09.html">2026-12-09</a></li>
-<li><a href="briefs/2026-12-08.html">2026-12-08</a></li>
-<li><a href="briefs/2026-12-07.html">2026-12-07</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-06.html">2026-12-06</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-05.html">2026-12-05</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-04.html">2026-12-04</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-03.html">2026-12-03</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-02.html">2026-12-02</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-12-01.html">2026-12-01</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-30.html">2026-11-30</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-29.html">2026-11-29</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-28.html">2026-11-28</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-27.html">2026-11-27</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-26.html">2026-11-26</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-25.html">2026-11-25</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-24.html">2026-11-24</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-23.html">2026-11-23</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-22.html">2026-11-22</a> <span class="audio-flag">audio</span></li>
-<li><a href="briefs/2026-11-21.html">2026-11-21</a> <span class="audio-flag">audio</span></li>
+  <ul class="archive-list" data-archive-list>
+<li><a class="archive-item" href="briefs/2026-12-18.html"><span class="archive-date">2026-12-18</span><span class="archive-title">Voice goes full-duplex as Anthropic tops $2 trillion</span><span class="archive-dek">OpenAI ships GPT-Live-1.2 with simultaneous listening, speaking, and vision, while Google swaps Hydrogen for Helium and Anthropic closes above $2 trillion. The market keeps pricing acceleration even as safety voices push for limits.</span></a></li>
+<li><a class="archive-item" href="briefs/2026-12-17.html"><span class="archive-date">2026-12-17</span><span class="archive-title">Open models go frontier while Congress, courts, and utilities squeeze the buildout</span><span class="archive-dek">Mistral AI released frontier-class open-weight models in partnership with NVIDIA, while Washington, regulators, and state utilities keep hammering the AI infrastructure story from the outside. The center of gravity has shifted from model capability to who pays for it and who can trust it.</span></a></li>
+<li><a class="archive-item" href="briefs/2026-12-16.html"><span class="archive-date">2026-12-16</span><span class="archive-title">Governance pressure meets a wave of frontier AI launches</span><span class="archive-dek">Google launched Gemini Titanium, a dedicated frontier cyber defense model, while states sue OpenAI, Anthropic and Google over dangerous technology and OpenAI&#x27;s funding round stalls. Markets split between AI deal optimism and Southeast Asia outflows.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-15.html"><span class="archive-date">2026-12-15</span><span class="archive-title">Decision Models Arrive as the AI Trade Unravels</span><span class="archive-dek">Google’s Gemini Decision 2 pushes a new class of model that scores inputs instead of generating text, while global stocks drift toward losing 2026 gains as AI spending doubts spread. Anthropic’s first IPO lockup period expired and its stock climbed, putting the AI valuation debate front and center.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-14.html"><span class="archive-date">2026-12-14</span><span class="archive-title">Agents Go Proactive, While AI Fears Rattles Markets</span><span class="archive-dek">Google is recasting Gemini as a proactive assistant that taps you before you ask, while Anthropic readies for a potentially huge stock day and markets digest fresh doubts about the AI spending boom.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-13.html"><span class="archive-date">2026-12-13</span><span class="archive-title">Frontier labs race ahead while the science of how they work stays unfinished</span><span class="archive-dek">OpenAI and Anthropic both ship headline-grabbing results this week, from math proofs to animation breakthroughs, while their own leaders admit the underlying mechanisms remain a mystery. The tension between capability gains and mechanistic understanding is the story of the day.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-12.html"><span class="archive-date">2026-12-12</span><span class="archive-title">The AI reckoning: agents, money, and the closing window</span><span class="archive-dek">Cyberattack agents get distracted by Tetris, OpenAI misses revenue targets, and former safety insiders push lawmakers to slow frontier development.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-11.html"><span class="archive-date">2026-12-11</span><span class="archive-title">GPT-6.3 Astra goes native on video and audio</span><span class="archive-dek">OpenAI&#x27;s new flagship promises to see and hear directly instead of relying on transcripts and still frames, while regulation, data-center heat, and platform governance all tighten around the industry.</span></a></li>
+<li><a class="archive-item" href="briefs/2026-12-10.html"><span class="archive-date">2026-12-10</span><span class="archive-title">AI markets wobble as Nvidia faces a second day of scrutiny</span><span class="archive-dek">Investors flinched at the financing of the AI boom while Washington wrestles with chip controls and Nvidia&#x27;s evolving business model.</span></a></li>
+<li><a class="archive-item" href="briefs/2026-12-09.html"><span class="archive-date">2026-12-09</span><span class="archive-title">The AI boom meets its first cracks</span><span class="archive-dek">Spending justification, energy costs, and export controls are all under pressure this week, while startups keep raising and product releases keep rolling.</span></a></li>
+<li><a class="archive-item" href="briefs/2026-12-08.html"><span class="archive-date">2026-12-08</span><span class="archive-title">AI safety panic meets chip-driven markets</span><span class="archive-dek">Microsoft is calling for laws to restrict dangerous AI, Anthropic is throttling Claude around cryptography, and markets are wobbling on AI-trade and chip-shortage fears.</span></a></li>
+<li><a class="archive-item" href="briefs/2026-12-07.html"><span class="archive-date">2026-12-07</span><span class="archive-title">Frontier labs race for safety metrics while agents move from demos to standards</span><span class="archive-dek">Anthropic and OpenAI both disclosed internal progress measures this week, while Nvidia, Microsoft and OpenAI committed to shared agent standards. The backdrop is volatile: Nvidia shares rallied after two days of selling, and OpenAI is fighting school shooting lawsuits while a judge rejected a bid to seal ChatGPT conversations.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-06.html"><span class="archive-date">2026-12-06</span><span class="archive-title">AI trade slips as Nvidia scandal bites, while Apple eyes an agent app store</span><span class="archive-dek">Fresh AI news today spans vibe-coding wind-downs, music platforms policing AI content, and a Senate hearing that became a bipartisan punchline. Markets are still weighing whether the AI rally can hold.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-05.html"><span class="archive-date">2026-12-05</span><span class="archive-title">Cryptography cracks, Huang deflects, and bond markets exhale</span><span class="archive-dek">This week&#x27;s headlines span AI-discovered cryptography flaws, Nvidia&#x27;s congressional testimony, and a pullback in Big Tech&#x27;s borrowing. The pattern is a shift from pure hype to governance and accountability.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-04.html"><span class="archive-date">2026-12-04</span><span class="archive-title">AI&#x27;s bottleneck is capital, not capability</span><span class="archive-dek">OpenAI&#x27;s annualized revenue reportedly hovers near $50B while Nvidia delays its SEC filing and TSMC adds $100B to Arizona, showing how chips, compute, and governance now define the AI era. Policy is catching up, with the AI Bill of Rights debate, an AI-tool breach at DoorDash, and kids&#x27; toy bans.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-03.html"><span class="archive-date">2026-12-03</span><span class="archive-title">Huang&#x27;s Senate hearing spirals into a credibility crisis as an OpenAI revenue report rattles the AI trade</span><span class="archive-dek">The AI story is no longer about capability; it is about trust and capital. Huang&#x27;s testimony on chip smuggling and a personal affair has turned into a credibility crisis, while a report that OpenAI is missing revenue targets pushed Softbank and Korean stocks down and left the AI trade off its cusp.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-02.html"><span class="archive-date">2026-12-02</span><span class="archive-title">Google ships a faster Gemini voice model while Sanders declares AI a national emergency</span><span class="archive-dek">The consumer surface keeps accelerating, with Gemini 4 Live and OpenAI&#x27;s Dots rollout, while the policy surface is playing catch-up: Bernie Sanders calls AI a national emergency and Nvidia&#x27;s Jensen Huang faces a 12-hour closed-door hearing. The result is a day where the product story and the policy story diverge, the code ships fast and the rules are still catching up.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-12-01.html"><span class="archive-date">2026-12-01</span><span class="archive-title">The encryption scare fizzles, Huang’s scandal keeps moving, and Amazon goes open-weight</span><span class="archive-dek">Anthropic’s cryptography paper turned the rumor mill toward the end of internet encryption, but the result is narrower and more impractical than the fear. Huang’s congressional testimony and the scandal timeline turned Nvidia into a market story, while Amazon released Ergo, its first open-weight model, on the premise that enterprise data should stay out of proprietary hands.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-30.html"><span class="archive-date">2026-11-30</span><span class="archive-title">AI labs hit the brakes: delays, laws, and a post-quantum scare</span><span class="archive-dek">Anthropic pushes back its next model and asks for laws to slow the frontier, and OpenAI echoes the plea without a plan. The encryption scare that dominated the week fades into a post-quantum question, and the Apple-OpenAI fight turns legal.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-29.html"><span class="archive-date">2026-11-29</span><span class="archive-title">AI Trades Rebound, Open-Source Ambitions Rise, and Huang Testifies</span><span class="archive-dek">Global equities extended their best week since 2023 as the AI trade found fresh momentum, while American open-source AI ambitions and a Congressional hearing on Nvidia took center stage.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-28.html"><span class="archive-date">2026-11-28</span><span class="archive-title">AI Stakes Rise as Anthropic Is Priced, School Districts Pull Google AI, and Samsung Rethinks Photos</span><span class="archive-dek">Investors are pricing Anthropic, policymakers are pushing back on AI in schools, and Samsung is betting that generative re-editing will redefine the camera.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-27.html"><span class="archive-date">2026-11-27</span><span class="archive-title">AI&#x27;s infrastructure is being repriced, and schools are pushing back</span><span class="archive-dek">Labeled follow-ups on Anthropic&#x27;s IPO and Nvidia&#x27;s leadership crisis sharpen the economics debate, while L.A. Unified turns off AI summaries in one of the nation&#x27;s largest school districts.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-26.html"><span class="archive-date">2026-11-26</span><span class="archive-title">The AI boom hits a chokepoint: chips, chats and cash</span><span class="archive-dek">Nvidia pauses shipments to Southeast Asia, Character.AI&#x27;s bankruptcy data auction is challenged, and Anthropic&#x27;s public debut sits beside a human-made game&#x27;s record launch.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-25.html"><span class="archive-date">2026-11-25</span><span class="archive-title">Nvidia&#x27;s credit, governance, and Megaspeed questions collide</span><span class="archive-dek">The AI boom&#x27;s center of gravity is shifting from models to infrastructure, regulation, and accountability. Nvidia&#x27;s possible credit downgrade, code-of-conduct breach, and Megaspeed questions land at once, while safety and privacy scrutiny close in around the rest of the industry.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-24.html"><span class="archive-date">2026-11-24</span><span class="archive-title">Huang is back, AI keeps proving itself, and the rules are still catching up</span><span class="archive-dek">Jensen Huang returned to Nvidia with White House backing and apologized to staff, while AI-assisted proofs, protein design, and agent benchmarks keep pushing capability claims forward. Markets, regulators, and platforms are racing to catch up.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-23.html"><span class="archive-date">2026-11-23</span><span class="archive-title">Jensen Huang is back, and the rest of AI is racing on</span><span class="archive-dek">Nvidia&#x27;s CEO returned after a board reversal, with Trump reportedly involved. Meanwhile Anthropic ships agentic code review, Amazon buys Decart, and states sue SpaceX over Grok.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-22.html"><span class="archive-date">2026-11-22</span><span class="archive-title">Capital bets big on Anthropic while the sector grapples with outages, safety, and agents</span><span class="archive-dek">Anthropic&#x27;s pre-IPO backers share their conviction, while tech outages, AI-agent bans, and an AI-music backlash show the industry straining in every direction.</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="briefs/2026-11-21.html"><span class="archive-date">2026-11-21</span><span class="archive-title">AI is everywhere this week: proofs, IPOs, and outages</span><span class="archive-dek">Anthropic went public, mathematicians claim AI-assisted breakthroughs, and the internet is having a bad week.</span></a> <span class="audio-flag">audio</span></li>
   </ul>
   <h2>Market closes</h2>
-  <ul class="archive-list">
-<li><a href="closes/2026-12-18.html">2026-12-18</a></li>
-<li><a href="closes/2026-12-17.html">2026-12-17</a></li>
-<li><a href="closes/2026-12-16.html">2026-12-16</a></li>
-<li><a href="closes/2026-12-15.html">2026-12-15</a></li>
-<li><a href="closes/2026-12-14.html">2026-12-14</a></li>
-<li><a href="closes/2026-12-11.html">2026-12-11</a></li>
-<li><a href="closes/2026-12-10.html">2026-12-10</a></li>
-<li><a href="closes/2026-12-09.html">2026-12-09</a></li>
-<li><a href="closes/2026-12-08.html">2026-12-08</a></li>
-<li><a href="closes/2026-12-07.html">2026-12-07</a></li>
-<li><a href="closes/2026-12-04.html">2026-12-04</a></li>
-<li><a href="closes/2026-12-03.html">2026-12-03</a></li>
-<li><a href="closes/2026-12-02.html">2026-12-02</a></li>
-<li><a href="closes/2026-12-01.html">2026-12-01</a></li>
-<li><a href="closes/2026-11-30.html">2026-11-30</a></li>
-<li><a href="closes/2026-11-27.html">2026-11-27</a></li>
-<li><a href="closes/2026-11-26.html">2026-11-26</a></li>
-<li><a href="closes/2026-11-25.html">2026-11-25</a></li>
-<li><a href="closes/2026-11-24.html">2026-11-24</a></li>
-<li><a href="closes/2026-11-23.html">2026-11-23</a></li>
-<li><a href="closes/2026-11-21.html">2026-11-21</a></li>
+  <ul class="archive-list" data-archive-list>
+<li><a class="archive-item" href="closes/2026-12-18.html"><span class="archive-date">2026-12-18</span><span class="archive-title">2026-12-18</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-17.html"><span class="archive-date">2026-12-17</span><span class="archive-title">2026-12-17</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-16.html"><span class="archive-date">2026-12-16</span><span class="archive-title">2026-12-16</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a></li>
+<li><a class="archive-item" href="closes/2026-12-15.html"><span class="archive-date">2026-12-15</span><span class="archive-title">2026-12-15</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a></li>
+<li><a class="archive-item" href="closes/2026-12-14.html"><span class="archive-date">2026-12-14</span><span class="archive-title">2026-12-14</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-11.html"><span class="archive-date">2026-12-11</span><span class="archive-title">2026-12-11</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-10.html"><span class="archive-date">2026-12-10</span><span class="archive-title">2026-12-10</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-09.html"><span class="archive-date">2026-12-09</span><span class="archive-title">2026-12-09</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-08.html"><span class="archive-date">2026-12-08</span><span class="archive-title">2026-12-08</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-07.html"><span class="archive-date">2026-12-07</span><span class="archive-title">2026-12-07</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-04.html"><span class="archive-date">2026-12-04</span><span class="archive-title">2026-12-04</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-03.html"><span class="archive-date">2026-12-03</span><span class="archive-title">2026-12-03</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-02.html"><span class="archive-date">2026-12-02</span><span class="archive-title">2026-12-02</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-12-01.html"><span class="archive-date">2026-12-01</span><span class="archive-title">2026-12-01</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-11-30.html"><span class="archive-date">2026-11-30</span><span class="archive-title">2026-11-30</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-11-27.html"><span class="archive-date">2026-11-27</span><span class="archive-title">2026-11-27</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-11-26.html"><span class="archive-date">2026-11-26</span><span class="archive-title">2026-11-26</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-11-25.html"><span class="archive-date">2026-11-25</span><span class="archive-title">2026-11-25</span><span class="archive-dek">Verified quotes for the day: 23 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-11-24.html"><span class="archive-date">2026-11-24</span><span class="archive-title">2026-11-24</span><span class="archive-dek">Verified quotes for the day: 14 symbols</span></a></li>
+<li><a class="archive-item" href="closes/2026-11-23.html"><span class="archive-date">2026-11-23</span><span class="archive-title">2026-11-23</span><span class="archive-dek">Verified quotes for the day: 14 symbols</span></a> <span class="audio-flag">audio</span></li>
+<li><a class="archive-item" href="closes/2026-11-21.html"><span class="archive-date">2026-11-21</span><span class="archive-title">2026-11-21</span><span class="archive-dek">Verified quotes for the day: 14 symbols</span></a></li>
   </ul>
+  <p class="archive-empty" hidden>No editions match your search.</p>
 </main>
 <footer class="colophon">
-  <p><a href="index.html">Home</a></p>
+  <p><a href="index.html">Home</a> · <a href="feed.xml">RSS / Podcast feed</a></p>
 </footer>
+<script>
+(function () {
+  var q = document.getElementById('archive-q');
+  var lists = document.querySelectorAll('[data-archive-list]');
+  var empty = document.querySelector('.archive-empty');
+  q.addEventListener('input', function () {
+    var needle = q.value.trim().toLowerCase();
+    var visible = 0;
+    lists.forEach(function (ul) {
+      ul.querySelectorAll('li').forEach(function (li) {
+        var show = !needle || li.textContent.toLowerCase().indexOf(needle) !== -1;
+        li.hidden = !show;
+        if (show) visible++;
+      });
+    });
+    empty.hidden = visible !== 0;
+  });
+})();
+</script>
 </body>
 </html>
