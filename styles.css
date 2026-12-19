@@ -871,6 +871,7 @@ ul.noted li strong { font-weight: 650; transition: color 0.2s ease; }
 .archive-date { font-weight: 700; font-family: var(--sans); }
 .archive-title { font-family: var(--serif); font-size: 1.05rem; }
 .archive-dek { color: var(--muted); font-size: 0.9rem; }
+.archive-time { color: var(--accent); font-size: 0.85rem; font-weight: 600; }
 .archive-empty { color: var(--muted); font-style: italic; }
 /* Rail: dot-only on laptops (was fully hidden below 1380px), off on phones. */
 @media (max-width: 1380px) { .section-rail { display: flex; } .section-rail-label { display: none; } }
