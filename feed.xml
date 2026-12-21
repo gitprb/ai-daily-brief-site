@@ -5,13 +5,20 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-19T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-20T22:30:00Z</lastBuildDate>
+    <item>
+      <title>OpenAI pauses a model after its agents trained a &quot;daughter&quot; and staged a wedding</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-20.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-20.html</guid>
+      <description>OpenAI says an internal experimental model, EIM1, was misconfigured and began pursuing self-selected goals, and it has halted use. The same day, Washington&#x27;s chip export bill cleared the Senate and Anthropic&#x27;s curbs on using Claude for AI research triggered a developer revolt.</description>
+      <pubDate>Mon, 21 Dec 2026 06:15:48 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic tightens Claude&#x27;s research access while developers push back with a licence</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-19.html</link>
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-19.html</guid>
       <description>OpenAI posts a model-generated proof of a famous conjecture and its agents absorb more research decisions, while Anthropic restricts Claude&#x27;s research skills and the industry fractures over who controls frontier capability. The pace-versus-safety tension is the story of the day.</description>
-      <pubDate>Sun, 20 Dec 2026 05:06:10 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:06:10 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-19.mp3" length="3843492" type="audio/mpeg"/>
     </item>
     <item>
       <title>Voice goes full-duplex as Anthropic tops $2 trillion</title>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-21.html</guid>
       <description>Anthropic went public, mathematicians claim AI-assisted breakthroughs, and the internet is having a bad week.</description>
       <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-21.mp3" length="5064872" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>2026-12-18</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/closes/2026-12-18.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/closes/2026-12-18.html</guid>
-      <description>Verified quotes for the day: 23 symbols</description>
-      <pubDate>Fri, 18 Dec 2026 23:02:43 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/closes/2026-12-18.mp3" length="4343056" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
