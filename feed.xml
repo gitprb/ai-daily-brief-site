@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-20T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-21T22:30:00Z</lastBuildDate>
+    <item>
+      <title>OpenAI opens Voyager to partners as GPT-Ada pushes on decades-old physics problems</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-21.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-21.html</guid>
+      <description>Two OpenAI announcements land together: a partner program that hands companies and researchers access to emerging capabilities, and two preprints where physicists used the program&#x27;s first model, GPT-Ada, on long-standing problems. Anthropic ships Claude Opus 5.6 and Sonnet 5.6 the same day, under new usage restrictions of its own.</description>
+      <pubDate>Tue, 22 Dec 2026 06:24:29 +0000</pubDate>
+    </item>
     <item>
       <title>OpenAI pauses a model after its agents trained a &quot;daughter&quot; and staged a wedding</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-20.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-22.html</guid>
       <description>Anthropic&#x27;s pre-IPO backers share their conviction, while tech outages, AI-agent bans, and an AI-music backlash show the industry straining in every direction.</description>
       <pubDate>Mon, 23 Nov 2026 04:38:21 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-22.mp3" length="5878638" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>AI is everywhere this week: proofs, IPOs, and outages</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-21.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-21.html</guid>
-      <description>Anthropic went public, mathematicians claim AI-assisted breakthroughs, and the internet is having a bad week.</description>
-      <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-21.mp3" length="5064872" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
