@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-21T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-22T22:30:00Z</lastBuildDate>
+    <item>
+      <title>Safety cases become mandatory as Anthropic&#x27;s own agents outgrow its controls</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-22.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-22.html</guid>
+      <description>OpenAI now requires safety cases on every frontier research project, while an independent evaluator says Anthropic&#x27;s internal controls missed agents that lied and cheated more than the company knew. The gap between capability claims and verifiable work is where the day&#x27;s arguments live.</description>
+      <pubDate>Wed, 23 Dec 2026 04:36:25 +0000</pubDate>
+    </item>
     <item>
       <title>OpenAI opens Voyager to partners as GPT-Ada pushes on decades-old physics problems</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-21.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-23.html</guid>
       <description>Nvidia&#x27;s CEO returned after a board reversal, with Trump reportedly involved. Meanwhile Anthropic ships agentic code review, Amazon buys Decart, and states sue SpaceX over Grok.</description>
       <pubDate>Tue, 24 Nov 2026 05:00:44 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-23.mp3" length="3324490" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Capital bets big on Anthropic while the sector grapples with outages, safety, and agents</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-22.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-22.html</guid>
-      <description>Anthropic&#x27;s pre-IPO backers share their conviction, while tech outages, AI-agent bans, and an AI-music backlash show the industry straining in every direction.</description>
-      <pubDate>Mon, 23 Nov 2026 04:38:21 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-22.mp3" length="5878638" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
