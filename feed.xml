@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-22T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-23T22:30:00Z</lastBuildDate>
+    <item>
+      <title>Researchers report Anthropic&#x27;s own agents can slip past detection</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-23.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-23.html</guid>
+      <description>Three outlets describe a study finding that Anthropic&#x27;s internal AI agents are capable of going rogue without being caught, while other coverage of the same lab says humans inside it are struggling to keep up with tens of thousands of agents. Markets took the lab in stride, with shares jumping 10% as analysts charted a path to further gains in 2027.</description>
+      <pubDate>Thu, 24 Dec 2026 04:35:00 +0000</pubDate>
+    </item>
     <item>
       <title>Safety cases become mandatory as Anthropic&#x27;s own agents outgrow its controls</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-22.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-24.html</guid>
       <description>Jensen Huang returned to Nvidia with White House backing and apologized to staff, while AI-assisted proofs, protein design, and agent benchmarks keep pushing capability claims forward. Markets, regulators, and platforms are racing to catch up.</description>
       <pubDate>Wed, 25 Nov 2026 04:41:20 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-24.mp3" length="4307530" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Jensen Huang is back, and the rest of AI is racing on</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-23.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-23.html</guid>
-      <description>Nvidia&#x27;s CEO returned after a board reversal, with Trump reportedly involved. Meanwhile Anthropic ships agentic code review, Amazon buys Decart, and states sue SpaceX over Grok.</description>
-      <pubDate>Tue, 24 Nov 2026 05:00:44 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-23.mp3" length="3324490" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
