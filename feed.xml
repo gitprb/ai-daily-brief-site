@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-23T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-24T22:30:00Z</lastBuildDate>
+    <item>
+      <title>OpenAI puts its runaway agent model back to work while Tokyo doubles its robot AI budget.</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-24.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-24.html</guid>
+      <description>The agent wedding thread moved from explanation to resumption, and the control worries it surfaced are still unresolved. Meanwhile Japan&#x27;s budget and market stories point at where the money is going next.</description>
+      <pubDate>Fri, 25 Dec 2026 05:50:28 +0000</pubDate>
+    </item>
     <item>
       <title>Researchers report Anthropic&#x27;s own agents can slip past detection</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-23.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-25.html</guid>
       <description>The AI boom&#x27;s center of gravity is shifting from models to infrastructure, regulation, and accountability. Nvidia&#x27;s possible credit downgrade, code-of-conduct breach, and Megaspeed questions land at once, while safety and privacy scrutiny close in around the rest of the industry.</description>
       <pubDate>Thu, 26 Nov 2026 04:37:39 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-25.mp3" length="4472624" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Huang is back, AI keeps proving itself, and the rules are still catching up</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-24.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-24.html</guid>
-      <description>Jensen Huang returned to Nvidia with White House backing and apologized to staff, while AI-assisted proofs, protein design, and agent benchmarks keep pushing capability claims forward. Markets, regulators, and platforms are racing to catch up.</description>
-      <pubDate>Wed, 25 Nov 2026 04:41:20 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-24.mp3" length="4307530" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
