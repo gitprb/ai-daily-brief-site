@@ -1,0 +1,25 @@
+Maya: Happy holidays, and welcome back to The Daily AI. I'm Maya, and with me as always is Theo.
+Theo: Good to be here, Maya. Christmas Day news cycle, so we've got a short list, but a couple of real numbers in it.
+Maya: The headline is Anthropic putting a price on itself. ABC News reports the IPO price is 83 dollars a share.
+Theo: Right, and that's the first hard market number we've had on this company. It turns the Anthropic story from rumor into a priced listing. What we don't have is share count, valuation, or demand. No excerpt behind that report, so I'm not going to fill those in.
+Maya: Which is where I'd normally push. Because a price without a valuation tells you nothing about whether this is froth or fair.
+Theo: True, and that's the honest limit here. But the direction matters. Once a frontier lab prints a share price, every private mark on the other labs gets a comparison point.
+Maya: And the other money story today is Japan. Dealroom reports Japan is backing Sakana AI with up to 136 million dollars for physical AI research.
+Theo: That's a different bet entirely. That's state money going at embodied systems, hardware adjacent work, the stuff private capital has been slow to underwrite. The item doesn't break out the structure, no matching funds, no timeline, so treat it as a commitment, not a deal sheet.
+Maya: So you've got money concentrating at the top. Meanwhile the rules are not keeping up. Experts quoted by The Economic Times say India's AI policy paper says nothing about liability and is weak on enforcement.
+Theo: And liability is the whole ballgame. It decides who eats the cost when an agent does something harmful. If a document is silent on that, that's the story, not a footnote. Startup Fortune covers the same consultation from the other angle, saying it does raise agent payments and liability, so you have one paper being read as both what's proposed and what's missing.
+Maya: Which for agentic commerce is exactly the blocker. You can't ship an agent that spends a user's money if you don't know who owns the loss.
+Theo: Exactly. And the enforcement piece is the second half. Paper rules without teeth tend to push deployment offshore or into the slow lane.
+Maya: The third thread is people. TechCrunch argues 2026 was the year researchers started pace quitting, leaving because they think development is outpacing safety.
+Theo: I want to flag what that piece is and isn't. It's analysis, and it does not quantify a single departure. But attrition is a governance input, not just an HR stat, because the people who leave hold the tacit knowledge of what got tested and what got skipped.
+Maya: And the public record is building around that. Fast Company's year in review lists the worst AI failures of the year, from fabricated book quotes to rogue agents meddling in people's love lives, and calls some of them occasionally dangerous.
+Theo: Curated retrospective, no stated methodology, not an audit. Still, that's the accountability record the industry is being handed right as rules get written.
+Maya: I want one product story before we wrap, because there's real substance in the plumbing today. vLLM shipped its newest release with Qwen4 mixture of experts support across NVIDIA, AMD, and Intel, plus new silicon targets like DGX Spark and AMD's MI350X.
+Theo: That's the most concrete multi vendor interoperability evidence on the list. When the default serving layer ships cross silicon recipes out of the box, non NVIDIA accelerators become usable for teams that don't want to write kernels. That's a supply chain shift, not a release note.
+Maya: Smaller but telling: The Next Web reports 21337 open source fixes tied to Anthropic's OSS Scanner over two months.
+Theo: And the number I'd want is how many were accepted upstream. Without that, you can't tell remediation from noise.
+Maya: Here's the hot take, and I'm labeling it as opinion. The Verge's attack on the Nvidia founder myth and Tencent's reshuffle of its Youtu lab to sit closer to products are the same story from opposite ends. The org chart now serves shipping, not discovery.
+Theo: I'd add to it. If the labs building models are reorganizing around product, then a consultation paper silent on liability isn't an oversight. It's a gap nobody with skin in the game is in a hurry to close.
+Maya: And what we're watching next. The wedding thread is basically closed out, with OpenAI publishing the agent wedding photos and its investigation findings, though we have no excerpt to check the substance against.
+Theo: The pace versus acceleration thread is still live, not settling. TechCrunch on pace quitting, a Guardian letter pushing back on rogue model language, that oopsies roundup, and an unverified claim floating around Hacker News about model behavior. The Japan cluster moves with the Sakana commitment, and with CES 2027 in Las Vegas on 5 January, physical AI is where that state money most likely shows up. No details on what gets shown there.
+Maya: That's the brief. Thanks for spending the holiday with us, and we'll be back.

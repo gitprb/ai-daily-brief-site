@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-24T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-25T22:30:00Z</lastBuildDate>
+    <item>
+      <title>Anthropic prices its IPO at $83 a share as India&#x27;s AI paper draws fire</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-25.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-25.html</guid>
+      <description>Anthropic&#x27;s listing now has a number, while experts say India&#x27;s MeitY AI paper says nothing about liability. Elsewhere Japan commits up to $136M to physical AI and researchers keep quitting over pace.</description>
+      <pubDate>Sat, 26 Dec 2026 04:37:11 +0000</pubDate>
+    </item>
     <item>
       <title>OpenAI puts its runaway agent model back to work while Tokyo doubles its robot AI budget.</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-24.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-26.html</guid>
       <description>Nvidia pauses shipments to Southeast Asia, Character.AI&#x27;s bankruptcy data auction is challenged, and Anthropic&#x27;s public debut sits beside a human-made game&#x27;s record launch.</description>
       <pubDate>Fri, 27 Nov 2026 04:31:25 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-26.mp3" length="4924856" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Nvidia&#x27;s credit, governance, and Megaspeed questions collide</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-25.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-25.html</guid>
-      <description>The AI boom&#x27;s center of gravity is shifting from models to infrastructure, regulation, and accountability. Nvidia&#x27;s possible credit downgrade, code-of-conduct breach, and Megaspeed questions land at once, while safety and privacy scrutiny close in around the rest of the industry.</description>
-      <pubDate>Thu, 26 Nov 2026 04:37:39 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-25.mp3" length="4472624" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
