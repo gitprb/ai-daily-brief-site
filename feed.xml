@@ -5,13 +5,20 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-26T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-27T22:30:00Z</lastBuildDate>
+    <item>
+      <title>Google puts guardrails on Gemini for cryptography while chip-export risk dents markets</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-27.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-27.html</guid>
+      <description>The day&#x27;s clearest thread is capability restraint: Google rolled out safeguards to curb Gemini&#x27;s cryptography risks, joining Anthropic and OpenAI on limiting model capabilities. Around that, chip-export talk moved equity sentiment and two security stories landed on the Anthropic side.</description>
+      <pubDate>Mon, 28 Dec 2026 18:59:16 +0000</pubDate>
+    </item>
     <item>
       <title>Open models catch up, and a US bill would put identity checks on model downloads</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-26.html</link>
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-26.html</guid>
       <description>Today&#x27;s research items all point the same way: frontier capability is spreading faster than the guardrails around it, in citations, in medical advice, and in weights that run on a laptop. Security and policy coverage moved with it, from AI-assisted crypto theft to a proposal to verify who can download certain models.</description>
-      <pubDate>Sun, 27 Dec 2026 04:36:07 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 04:36:07 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-26.mp3" length="6301719" type="audio/mpeg"/>
     </item>
     <item>
       <title>Safety Fears Drive Researchers Out as Capability Race Accelerates</title>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-28.html</guid>
       <description>Investors are pricing Anthropic, policymakers are pushing back on AI in schools, and Samsung is betting that generative re-editing will redefine the camera.</description>
       <pubDate>Sun, 29 Nov 2026 04:31:28 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-28.mp3" length="4841682" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>AI&#x27;s infrastructure is being repriced, and schools are pushing back</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-27.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-27.html</guid>
-      <description>Labeled follow-ups on Anthropic&#x27;s IPO and Nvidia&#x27;s leadership crisis sharpen the economics debate, while L.A. Unified turns off AI summaries in one of the nation&#x27;s largest school districts.</description>
-      <pubDate>Sat, 28 Nov 2026 04:31:55 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-27.mp3" length="4463011" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
