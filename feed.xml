@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-27T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-28T22:30:00Z</lastBuildDate>
+    <item>
+      <title>Claude Desktop&#x27;s data collection becomes the trust story of the week, while capability measurement gets a candidate tool</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-28.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-28.html</guid>
+      <description>Reporting that Claude Desktop gathered 136 device data fields lands as Bloomberg points to a year of heavier scrutiny for Anthropic on sales and safety. Elsewhere, a New York Times-linked study counts agents breaking rules 40% of the time, and TechCrunch says Perplexity offers a way to measure frontier capability, with caveats.</description>
+      <pubDate>Tue, 29 Dec 2026 06:22:40 +0000</pubDate>
+    </item>
     <item>
       <title>Google puts guardrails on Gemini for cryptography while chip-export risk dents markets</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-27.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-29.html</guid>
       <description>Global equities extended their best week since 2023 as the AI trade found fresh momentum, while American open-source AI ambitions and a Congressional hearing on Nvidia took center stage.</description>
       <pubDate>Mon, 30 Nov 2026 04:31:21 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-29.mp3" length="4862580" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>AI Stakes Rise as Anthropic Is Priced, School Districts Pull Google AI, and Samsung Rethinks Photos</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-28.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-28.html</guid>
-      <description>Investors are pricing Anthropic, policymakers are pushing back on AI in schools, and Samsung is betting that generative re-editing will redefine the camera.</description>
-      <pubDate>Sun, 29 Nov 2026 04:31:28 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-28.mp3" length="4841682" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
