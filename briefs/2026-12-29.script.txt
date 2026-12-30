@@ -1,0 +1,23 @@
+Maya: Welcome back to The Daily AI. I am Maya, and with me as always is Theo. Today is Tuesday, December 29, 2026.
+Theo: And Maya, the headline today is trust. A lab pulled a desktop tool after users objected, a hacker took model code, and the chip market added its own verdict.
+Maya: Let us start with the story that set this off. Anthropic shut down a fraud prevention test inside its Claude desktop app after privacy criticism. Yahoo Finance reported the axing, and the Guardian reported that the test had users desktops scanned.
+Theo: Right, and the order of operations is the problem. If a test reads more of a person machine than it should, that is a governance failure first. Containment and clear notice should have come before the run.
+Maya: And to be fair, they reversed it. That is a good sign for how fast they respond, and a not so good sign for how the thing got shipped in the first place.
+Theo: I would add that we still do not know what the scans captured, or how the test was designed. So the lesson is clear even if the details are thin.
+Maya: Second story. Google says a hacker stole the code for two of its Gemini models, in a data breach. Bloomberg adds that the intruder got into a Google system to take it.
+Theo: That is the shift worth naming. Until now, the fear was user data. Model code, the weight of the thing itself, is now an open attack target for every frontier lab.
+Maya: And the scope is unclear. Neither report says how much went, who took it, or whether the code is current or old.
+Theo: Which means the operational impact is unknown, and any claim about how safe a model really is now has a new edge case bolted on.
+Maya: Now the money side, and this is your lane. Samsung shares are on course for their worst quarter since 2000, on doubts about AI.
+Theo: Yes, and this is the cleanest signal we have that AI mood is reaching hardware profits. Memory chip demand was the engine of the whole AI trade, and sentiment has turned.
+Maya: What we cannot see is the split. The report does not break out how much of the drop is memory pricing and how much is just AI expectation.
+Theo: That matters for how you read it. Pricing is a cycle, expectation is a regime. And I would not guess which one is driving this.
+Maya: Same direction as the rest of the region. Asia closed 2026 mixed on the last trading day of the year, with early 2026 AI enthusiasm giving way to worry about possible curbs on the technology.
+Theo: Sentiment turning on policy instead of demand is the part I would flag. An industry priced on acceleration does not handle that well. The wrap does not name the curbs, so that is a caveat.
+Maya: And the year had its own little arc in Hong Kong. Two Chinese chip suppliers closed out the biggest IPO year since 2010 with debuts up more than 100 percent. Then tech stocks fell hard as lockups expired and early backers cashed out.
+Theo: Same year, two phases. First day euphoria, then the first supply overhang. Pops that size mark enthusiasm, not fundamentals.
+Maya: My take, and this is opinion, not reporting. The desktop tool shutdown and the cybersecurity test shutdown are the same lesson delivered twice. Agent products get to touch less of your machine than their vendors assume.
+Theo: And the fix is boring. Ship the local check, publish exactly what it reads, let people verify it themselves.
+Maya: Watch next. The desktop thread mostly resolved today, so what is left is whether Anthropic documents what it collected. Then the House has an AI hearing set for Feb. 9 with Anthropic chief Amodei and OpenAI chief Altman on the list, though the scope is not stated.
+Theo: From me, watch for follow up on the Gemini code theft, since scope and attribution are still missing. And CES opens Jan. 5 in Las Vegas, with consumer AI hardware and chips on the floor.
+Maya: That is The Daily AI for Tuesday, December 29. Thanks for listening, and see you tomorrow.

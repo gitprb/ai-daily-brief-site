@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-28T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-29T22:30:00Z</lastBuildDate>
+    <item>
+      <title>Anthropic kills its desktop tracking test as private remarks and model theft put AI trust in focus</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-29.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-29.html</guid>
+      <description>A privacy backlash over a hidden Claude Desktop tool forced a shutdown, while a reported breach exposed Gemini model code and Meta&#x27;s AI chief was recorded disparaging the humans his industry serves. The chip market added its own verdict, with Samsung on course for its worst quarter since 2000. Context is thin on several of these stories, and this brief flags where that is true.</description>
+      <pubDate>Wed, 30 Dec 2026 04:48:36 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Desktop&#x27;s data collection becomes the trust story of the week, while capability measurement gets a candidate tool</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-28.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-30.html</guid>
       <description>Anthropic pushes back its next model and asks for laws to slow the frontier, and OpenAI echoes the plea without a plan. The encryption scare that dominated the week fades into a post-quantum question, and the Apple-OpenAI fight turns legal.</description>
       <pubDate>Tue, 01 Dec 2026 04:36:12 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-30.mp3" length="5830991" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>AI Trades Rebound, Open-Source Ambitions Rise, and Huang Testifies</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-29.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-29.html</guid>
-      <description>Global equities extended their best week since 2023 as the AI trade found fresh momentum, while American open-source AI ambitions and a Congressional hearing on Nvidia took center stage.</description>
-      <pubDate>Mon, 30 Nov 2026 04:31:21 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-29.mp3" length="4862580" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
