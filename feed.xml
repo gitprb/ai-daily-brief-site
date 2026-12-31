@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-29T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-30T22:30:00Z</lastBuildDate>
+    <item>
+      <title>SpaceX says its Anthropic access is restored, after a distillation dispute and a new Tesla deal</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-30.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-30.html</guid>
+      <description>The fight over whether SpaceX used Claude to train Grok moved fast: Musk says he cut the access himself, and now says the dispute is resolved. Anthropic&#x27;s customers are learning that model access terms are negotiated in public.</description>
+      <pubDate>Thu, 31 Dec 2026 19:16:25 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic kills its desktop tracking test as private remarks and model theft put AI trust in focus</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-29.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-01.html</guid>
       <description>Anthropic’s cryptography paper turned the rumor mill toward the end of internet encryption, but the result is narrower and more impractical than the fear. Huang’s congressional testimony and the scandal timeline turned Nvidia into a market story, while Amazon released Ergo, its first open-weight model, on the premise that enterprise data should stay out of proprietary hands.</description>
       <pubDate>Wed, 02 Dec 2026 04:36:40 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-01.mp3" length="7771158" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>AI labs hit the brakes: delays, laws, and a post-quantum scare</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-30.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-30.html</guid>
-      <description>Anthropic pushes back its next model and asks for laws to slow the frontier, and OpenAI echoes the plea without a plan. The encryption scare that dominated the week fades into a post-quantum question, and the Apple-OpenAI fight turns legal.</description>
-      <pubDate>Tue, 01 Dec 2026 04:36:12 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-11-30.mp3" length="5830991" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
