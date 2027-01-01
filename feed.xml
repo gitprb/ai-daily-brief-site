@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-30T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2026-12-31T22:30:00Z</lastBuildDate>
+    <item>
+      <title>Year-end model rush meets a privacy hangover</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-31.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-31.html</guid>
+      <description>Grok 5 landed on the last day of 2026 with lab-run benchmarks and faster, cheaper per-token pricing, while ChatGPT Desktop turned up in two separate stories about local code leaving users&#x27; machines. Money moved too: Anthropic shares fell as security took priority over release cadence.</description>
+      <pubDate>Fri, 01 Jan 2027 04:35:17 +0000</pubDate>
+    </item>
     <item>
       <title>SpaceX says its Anthropic access is restored, after a distillation dispute and a new Tesla deal</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-30.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-02.html</guid>
       <description>The consumer surface keeps accelerating, with Gemini 4 Live and OpenAI&#x27;s Dots rollout, while the policy surface is playing catch-up: Bernie Sanders calls AI a national emergency and Nvidia&#x27;s Jensen Huang faces a 12-hour closed-door hearing. The result is a day where the product story and the policy story diverge, the code ships fast and the rules are still catching up.</description>
       <pubDate>Thu, 03 Dec 2026 04:35:20 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-02.mp3" length="5803824" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>The encryption scare fizzles, Huang’s scandal keeps moving, and Amazon goes open-weight</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-01.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-01.html</guid>
-      <description>Anthropic’s cryptography paper turned the rumor mill toward the end of internet encryption, but the result is narrower and more impractical than the fear. Huang’s congressional testimony and the scandal timeline turned Nvidia into a market story, while Amazon released Ergo, its first open-weight model, on the premise that enterprise data should stay out of proprietary hands.</description>
-      <pubDate>Wed, 02 Dec 2026 04:36:40 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-01.mp3" length="7771158" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
