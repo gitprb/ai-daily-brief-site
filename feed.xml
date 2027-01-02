@@ -5,7 +5,14 @@
     <link>https://gitprb.github.io/ai-daily-brief-site/</link>
     <description>AI news and the market close, on one page — daily.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-31T22:30:00Z</lastBuildDate>
+    <lastBuildDate>2027-01-01T22:30:00Z</lastBuildDate>
+    <item>
+      <title>Year-end data disclosures and a fresh wall of state AI laws set the tone for 2027</title>
+      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2027-01-01.html</link>
+      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2027-01-01.html</guid>
+      <description>Anthropic said it unintentionally sent Claude chat titles and location data to a fraud prevention vendor for more than two years, and is now agreeing to an audit of its data practices and vendor ties. New state technology rules took effect today, covering everything from kids&#x27; algorithmic feeds to frontier model transparency.</description>
+      <pubDate>Sat, 02 Jan 2027 04:44:56 +0000</pubDate>
+    </item>
     <item>
       <title>Year-end model rush meets a privacy hangover</title>
       <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-31.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-03.html</guid>
       <description>The AI story is no longer about capability; it is about trust and capital. Huang&#x27;s testimony on chip smuggling and a personal affair has turned into a credibility crisis, while a report that OpenAI is missing revenue targets pushed Softbank and Korean stocks down and left the AI trade off its cusp.</description>
       <pubDate>Fri, 04 Dec 2026 04:35:19 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-03.mp3" length="7479840" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Google ships a faster Gemini voice model while Sanders declares AI a national emergency</title>
-      <link>https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-02.html</link>
-      <guid isPermaLink="true">https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-02.html</guid>
-      <description>The consumer surface keeps accelerating, with Gemini 4 Live and OpenAI&#x27;s Dots rollout, while the policy surface is playing catch-up: Bernie Sanders calls AI a national emergency and Nvidia&#x27;s Jensen Huang faces a 12-hour closed-door hearing. The result is a day where the product story and the policy story diverge, the code ships fast and the rules are still catching up.</description>
-      <pubDate>Thu, 03 Dec 2026 04:35:20 +0000</pubDate><enclosure url="https://gitprb.github.io/ai-daily-brief-site/briefs/2026-12-02.mp3" length="5803824" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
